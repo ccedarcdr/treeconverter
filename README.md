@@ -57,4 +57,7 @@ from Hiragana/Katakana/Kanji to Romaji, and from Romaji to Hiragana/Katakana/Kan
 4.) I am unsure if this works on Linux or MacOS, as well as older Windows OS formats (Vista, XP, etc.) If you would like to test these out, please let me know how they function!
 <br>
 <br>
+5.) I would like to add more conversion methods in the future for alternate forms of .frqs (such as .pmk and .llsm files). Please keep an eye out on the **Releases** page for updated files!
+<br>
+<br>
 _cdr, 2026_
