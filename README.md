@@ -2,7 +2,7 @@
 A Python conversion tool for converting .wav and .frq file names for UTAU recordings from Romaji to Hiragana and vice versa.
 
 # NOTICE
-⚠️ This tool was AI-assisted using Google Gemini. It wrote the base code (core assets), as well as did corrections when the code was flawed or non-working. I did roughly 40% of the work.
+⚠️ <ins>**This tool was AI-assisted using Google Gemini.**</ins> It wrote the base code (core assets), as well as did corrections when the code was flawed or non-working. I did roughly 40% of the work.
    If you are not okay with this, I completely understand. You are free to use the code however to study and rebuild your own version using any means, and it is highly encouraged.
    You have my permission to redistribute your rebuild/heavy edits and credit to me (cdr) is not necessary for it. (But if you would like to credit me for the idea, I'd be very happy.)
 
